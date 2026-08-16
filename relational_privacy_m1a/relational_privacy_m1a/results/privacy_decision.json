@@ -1,0 +1,10 @@
+{
+    "minimum_required_utility": 0.8,
+    "action": "REMOVE_ATTACK_RELEVANT_SNPS",
+    "snps_to_remove": 3,
+    "expected_privacy_attack_auc": 0.682,
+    "privacy_attack_auc_std": 0.038,
+    "expected_legitimate_utility_auc": 0.8404,
+    "legitimate_utility_auc_std": 0.0191,
+    "decision_reason": "Selected the strongest tested privacy intervention that preserves the required legitimate AI utility."
+}

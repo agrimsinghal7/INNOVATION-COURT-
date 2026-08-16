@@ -1,0 +1,10 @@
+{
+  "experiment": "M1A",
+  "families": 1000,
+  "snp_features": 40,
+  "related_auc": 0.7770715913179039,
+  "unrelated_auc": 0.4628852380381341,
+  "auc_difference": 0.31418635327976985,
+  "externality_demonstrated": true,
+  "note": "The threshold is only an engineering signal for this prototype; it is not a statistical significance test."
+}

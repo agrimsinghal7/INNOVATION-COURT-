@@ -1,0 +1,26 @@
+{
+    "decision": {
+        "minimum_required_utility": 0.8,
+        "action": "REMOVE_ATTACK_RELEVANT_SNPS",
+        "snps_to_remove": 3,
+        "expected_privacy_attack_auc": 0.682,
+        "privacy_attack_auc_std": 0.038,
+        "expected_legitimate_utility_auc": 0.8404,
+        "legitimate_utility_auc_std": 0.0191,
+        "decision_reason": "Selected the strongest tested privacy intervention that preserves the required legitimate AI utility."
+    },
+    "selected_snps": [
+        "SNP_008",
+        "SNP_003",
+        "SNP_001"
+    ],
+    "baseline_privacy_attack_auc": 0.7771,
+    "protected_privacy_attack_auc": 0.6703,
+    "baseline_legitimate_utility_auc": 0.9387,
+    "protected_legitimate_utility_auc": 0.8545,
+    "privacy_improvement": 0.1067,
+    "utility_loss": 0.0842,
+    "privacy_improved": true,
+    "utility_requirement_passed": true,
+    "verification_passed": true
+}
